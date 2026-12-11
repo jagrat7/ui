@@ -7,6 +7,7 @@
     "Next.js",
     "shadcn"
   ],
+  "icon": "app/icon.svg",
   "image": "docs/media/showcase.gif",
   "images": [
     "docs/media/showcase.gif"
