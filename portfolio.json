@@ -2,6 +2,7 @@
   "type": "web",
   "title": "jr7/ui",
   "description": "A registry of UI components I struggled to find elsewhere.",
+  "summary": "Gives your React app [numbered page controls](list-numbers@0), [a button that spins while loading](spinner-gap@1) and [a live audio waveform](waveform@3.3).",
   "tags": [
     "React",
     "Next.js",
